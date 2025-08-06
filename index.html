@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>뮤직뱅크 - AI 작사가</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <header class="header">
+            <h1 class="logo">🎵 뮤직뱅크</h1>
+            <p class="subtitle">AI 작사가와 함께하는 창작의 시작</p>
+        </header>
+
+        <main class="main-content">
+            <div class="settings-section">
+                <h2>설정</h2>
+                <div class="api-section">
+                    <label for="apiKey">Gemini API 키:</label>
+                    <div class="input-group">
+                        <input type="password" id="apiKey" placeholder="API 키를 입력하세요">
+                        <button id="saveApiKey" class="btn btn-secondary">저장</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="input-section">
+                <h2>노래 주제 입력</h2>
+                <div class="input-group">
+                    <textarea id="topicInput" placeholder="노래의 주제나 내용을 자유롭게 입력해주세요. 예: 사랑, 이별, 희망, 도시의 밤 등"></textarea>
+                </div>
+                <button id="generateLyrics" class="btn btn-primary">가사 생성하기</button>
+            </div>
+
+            <div class="result-section" id="resultSection" style="display: none;">
+                <h2>생성된 가사</h2>
+                <div class="result-content">
+                    <div class="lyrics-container">
+                        <h3>🎵 가사</h3>
+                        <div class="lyrics-text" id="lyricsText"></div>
+                        <button id="copyLyrics" class="btn btn-copy">가사 복사</button>
+                    </div>
+                    
+                    <div class="style-container">
+                        <h3>🎼 음악 스타일</h3>
+                        <div class="style-text" id="styleText"></div>
+                        <button id="copyStyle" class="btn btn-copy">스타일 복사</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="loading" id="loading" style="display: none;">
+                <div class="spinner"></div>
+                <p>AI가 창작하고 있어요...</p>
+            </div>
+        </main>
+
+        <footer class="footer">
+            <p>뮤직뱅크 - AI 작사가와 함께하는 음악 창작</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html> 
